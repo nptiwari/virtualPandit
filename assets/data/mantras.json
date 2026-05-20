@@ -1,0 +1,112 @@
+[
+  {
+    "id": "m1",
+    "categoryId": "morning-prayers",
+    "title": "Gayatri Mantra",
+    "category": "Morning Prayers",
+    "durationSeconds": 150,
+    "sanskritText": "ॐ भूर्भुवः स्वः\nतत् सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि\nधियो यो नः प्रचोदयात्।",
+    "englishInterpretation": "We meditate on the glory of the Creator who has created the Universe; who is worthy of Worship; who is the embodiment of Knowledge and Light; who is the remover of all Sin and Ignorance; may He enlighten our intellect.",
+    "audioUrl": "assets/audio/gayatri_mantra.mp3"
+  },
+  {
+    "id": "m2",
+    "categoryId": "morning-prayers",
+    "title": "Surya Namaskar Mantra",
+    "category": "Morning Prayers",
+    "durationSeconds": 120,
+    "sanskritText": "ॐ मित्राय नमः\nॐ रवये नमः\nॐ सूर्याय नमः\nॐ भानवे नमः\nॐ खगाय नमः",
+    "englishInterpretation": "Salutations to the friend of all, to the radiant one, to the one who is the cause of all, to the one who illumines all, to the one who moves quickly through the sky.",
+    "audioUrl": "assets/audio/surya_namaskar.mp3"
+  },
+  {
+    "id": "m3",
+    "categoryId": "morning-prayers",
+    "title": "Shanti Mantra",
+    "category": "Morning Prayers",
+    "durationSeconds": 60,
+    "sanskritText": "ॐ सह नाववतु।\nसह नौ भुनक्तु।\nसह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु\nमा विद्विषावहै।\nॐ शान्तिः शान्तिः शान्तिः।।",
+    "englishInterpretation": "May the Lord protect us both. May He nourish us both. May we work together with great energy. May our study be enlightening. May we not have hatred between us. Om, peace, peace, peace.",
+    "audioUrl": "assets/audio/shanti_mantra.mp3"
+  },
+  {
+    "id": "m4",
+    "categoryId": "festival-pujas",
+    "title": "Ganesh Vandana",
+    "category": "Festival Pujas",
+    "durationSeconds": 120,
+    "sanskritText": "वक्रतुण्ड महाकाय\nसूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव\nसर्वकार्येषु सर्वदा।।",
+    "englishInterpretation": "O Lord Ganesha, of large body and curved trunk, with the brilliance of a million suns, please make all my works obstacle-free, always and in everything.",
+    "audioUrl": "assets/audio/ganesh_vandana.mp3"
+  },
+  {
+    "id": "m5",
+    "categoryId": "festival-pujas",
+    "title": "Lakshmi Stuti",
+    "category": "Festival Pujas",
+    "durationSeconds": 135,
+    "sanskritText": "नमस्तेऽस्तु महामाये\nश्रीपीठे सुरपूजिते।\nशंखचक्रगदाहस्ते\nमहालक्ष्मि नमोऽस्तु ते।।",
+    "englishInterpretation": "Salutations to you, O great illusion, worshipped by the gods in the abode of Sri. O Mahalakshmi, holding the conch, disc, and mace, salutations to you.",
+    "audioUrl": "assets/audio/lakshmi_stuti.mp3"
+  },
+  {
+    "id": "m6",
+    "categoryId": "festival-pujas",
+    "title": "Durga Chalisa",
+    "category": "Festival Pujas",
+    "durationSeconds": 480,
+    "sanskritText": "नमो नमो दुर्गे सुख करनी।\nनमो नमो दुर्गे दुख हरनी।।\nनिरंकार है ज्योति तुम्हारी।\nतिहूं लोक फैली उजियारी।।",
+    "englishInterpretation": "Salutations to Durga, the giver of happiness. Salutations to Durga, the remover of sorrow. Your light is formless and illumines all three worlds.",
+    "audioUrl": "assets/audio/durga_chalisa.mp3"
+  },
+  {
+    "id": "m7",
+    "categoryId": "navagraha-shanti",
+    "title": "Mahamrityunjaya Mantra",
+    "category": "Navagraha Shanti",
+    "durationSeconds": 180,
+    "sanskritText": "ॐ त्र्यम्बकं यजामहे\nसुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान्\nमृत्योर्मुक्षीय मामृतात्।।",
+    "englishInterpretation": "We worship the three-eyed Lord Shiva who is fragrant and nourishes all beings. May He liberate us from death and grant us immortality, just as the cucumber is severed from its bondage to the vine.",
+    "audioUrl": "assets/audio/mahamrityunjaya.mp3"
+  },
+  {
+    "id": "m8",
+    "categoryId": "navagraha-shanti",
+    "title": "Navagraha Stotram",
+    "category": "Navagraha Shanti",
+    "durationSeconds": 210,
+    "sanskritText": "जपाकुसुम संकाशं\nकाश्यपेयं महाद्युतिम्।\nतमोऽरिं सर्वपापघ्नं\nप्रणतोऽस्मि दिवाकरम्।।",
+    "englishInterpretation": "I bow to the Sun, who is red like the hibiscus flower, the son of Kashyapa, of great brilliance, the enemy of darkness, who destroys all sins.",
+    "audioUrl": "assets/audio/navagraha_stotram.mp3"
+  },
+  {
+    "id": "m9",
+    "categoryId": "daily-chants",
+    "title": "Saraswati Vandana",
+    "category": "Daily Chants",
+    "durationSeconds": 90,
+    "sanskritText": "या कुन्देन्दुतुषारहारधवला\nया शुभ्रवस्त्रावृता।\nया वीणावरदण्डमण्डितकरा\nया श्वेतपद्मासना।।",
+    "englishInterpretation": "She who is as pure as the Kunda flower and the moon, draped in white garments, adorned with the veena in her blessed hands, seated on a white lotus — may that Goddess Saraswati protect me.",
+    "audioUrl": "assets/audio/saraswati_vandana.mp3"
+  },
+  {
+    "id": "m10",
+    "categoryId": "daily-chants",
+    "title": "Om Namah Shivaya",
+    "category": "Daily Chants",
+    "durationSeconds": 180,
+    "sanskritText": "ॐ नमः शिवाय।\nॐ नमः शिवाय।\nॐ नमः शिवाय।\nशिव शिव शिव शिव\nशिव शंकर।।",
+    "englishInterpretation": "Om, I bow to Lord Shiva. This panchakshara mantra is the most sacred mantra of Shaivism, meaning 'I bow to the auspicious one' or 'I bow to Lord Shiva'.",
+    "audioUrl": "assets/audio/om_namah_shivaya.mp3"
+  },
+  {
+    "id": "m11",
+    "categoryId": "daily-chants",
+    "title": "Hanuman Chalisa",
+    "category": "Daily Chants",
+    "durationSeconds": 420,
+    "sanskritText": "श्रीगुरु चरन सरोज रज\nनिज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु\nजो दायकु फल चारि।।",
+    "englishInterpretation": "Having cleaned the mirror of my mind with the pollen dust of holy Guru's Lotus feet, I narrate the pure glory of Raghubar (Ram), which bestows the four fruits of life.",
+    "audioUrl": "assets/audio/hanuman_chalisa.mp3"
+  }
+]

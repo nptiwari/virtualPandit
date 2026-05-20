@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p1",
+    "name": "Pt. Ramakant Sharma",
+    "verified": true,
+    "rating": 4.9,
+    "pujaCount": 120,
+    "services": ["Ganesh Puja", "Griha Pravesh", "Satyanarayan Katha", "Navagraha Shanti", "Vastu Shanti"],
+    "languages": ["Hindi", "Sanskrit", "English"],
+    "distanceKm": 2.5,
+    "availableNow": false,
+    "bio": "With over 15 years of experience in Vedic rituals and astrology, Pandit Ramakant Sharma holds a degree in Sanskrit from Banaras Hindu University. He specialises in family pujas and corporate Vastu ceremonies.",
+    "photoUrl": "https://i.pravatar.cc/150?img=11",
+    "nextMuhurat": {
+      "day": "Tomorrow",
+      "timeRange": "09:30 AM - 11:00 AM",
+      "fastFilling": true
+    },
+    "availableSlots": {
+      "2026-05-17": ["09:30", "11:00"],
+      "2026-05-18": ["08:00", "10:00", "14:00"],
+      "2026-05-20": ["09:00", "11:30", "16:00"]
+    },
+    "auspiciousDates": ["2026-05-17", "2026-05-20", "2026-05-25"]
+  },
+  {
+    "id": "p2",
+    "name": "Pt. Vishnu Shastri",
+    "verified": true,
+    "rating": 4.8,
+    "pujaCount": 85,
+    "services": ["Marriage Ceremonies", "Navagraha Shanti", "Griha Pravesh", "Mundan"],
+    "languages": ["Hindi", "Sanskrit"],
+    "distanceKm": 4.1,
+    "availableNow": true,
+    "bio": "Pandit Vishnu Shastri is a second-generation priest trained in traditional Vedic ceremonies. Specialises in marriage rituals (Vivah Sanskar) with authentic Vedic mantras.",
+    "photoUrl": "https://i.pravatar.cc/150?img=53",
+    "nextMuhurat": {
+      "day": "Today",
+      "timeRange": "02:00 PM - 04:00 PM",
+      "fastFilling": false
+    },
+    "availableSlots": {
+      "2026-05-16": ["14:00", "16:00"],
+      "2026-05-17": ["10:00", "14:00"],
+      "2026-05-19": ["08:00", "11:30", "14:00", "16:30"]
+    },
+    "auspiciousDates": ["2026-05-16", "2026-05-19", "2026-05-22"]
+  },
+  {
+    "id": "p3",
+    "name": "Pt. Rajesh Tiwari",
+    "verified": true,
+    "rating": 5.0,
+    "pujaCount": 200,
+    "services": ["Vastu Shanti", "Vedic Astrology", "Kundali Matching", "Griha Pravesh", "Satyanarayan Katha"],
+    "languages": ["Hindi", "Sanskrit", "English", "Marathi"],
+    "distanceKm": 1.2,
+    "availableNow": false,
+    "bio": "Pandit Rajesh Tiwari is a renowned Vastu expert and Vedic astrologer with 200+ successful pujas. He has advised Fortune 500 companies on Vastu compliance for their offices.",
+    "photoUrl": "https://i.pravatar.cc/150?img=33",
+    "nextMuhurat": {
+      "day": "Tomorrow",
+      "timeRange": "07:00 AM - 09:00 AM",
+      "fastFilling": true
+    },
+    "availableSlots": {
+      "2026-05-17": ["07:00", "09:00"],
+      "2026-05-21": ["08:00", "10:00", "11:30"],
+      "2026-05-23": ["09:00", "14:00"]
+    },
+    "auspiciousDates": ["2026-05-17", "2026-05-21", "2026-05-23", "2026-05-28"]
+  },
+  {
+    "id": "p4",
+    "name": "Pt. Arun Mishra",
+    "verified": false,
+    "rating": 4.6,
+    "pujaCount": 45,
+    "services": ["Ganesh Puja", "Satyanarayan Katha", "Lakshmi Puja"],
+    "languages": ["Hindi"],
+    "distanceKm": 3.8,
+    "availableNow": true,
+    "bio": "Young and enthusiastic priest with deep knowledge of traditional rituals. Pandit Arun Mishra brings energy and clarity to every ceremony, ensuring families understand the significance of each step.",
+    "photoUrl": "https://i.pravatar.cc/150?img=61",
+    "nextMuhurat": {
+      "day": "Today",
+      "timeRange": "05:00 PM - 07:00 PM",
+      "fastFilling": false
+    },
+    "availableSlots": {
+      "2026-05-16": ["17:00"],
+      "2026-05-18": ["08:00", "10:00", "14:00", "16:00"],
+      "2026-05-20": ["09:00", "11:00"]
+    },
+    "auspiciousDates": ["2026-05-16", "2026-05-18", "2026-05-20"]
+  },
+  {
+    "id": "p5",
+    "name": "Pt. Suresh Pandey",
+    "verified": true,
+    "rating": 4.7,
+    "pujaCount": 130,
+    "services": ["Marriage Ceremonies", "Vastu Shanti", "Griha Pravesh", "Navagraha Shanti", "Kundali Matching"],
+    "languages": ["Hindi", "Sanskrit", "Bengali"],
+    "distanceKm": 6.0,
+    "availableNow": false,
+    "bio": "Pandit Suresh Pandey combines rigorous scriptural training with a warm, approachable style. He has performed ceremonies for families across three generations and is beloved for his clear mantra explanations.",
+    "photoUrl": "https://i.pravatar.cc/150?img=45",
+    "nextMuhurat": {
+      "day": "Day after Tomorrow",
+      "timeRange": "10:00 AM - 12:00 PM",
+      "fastFilling": false
+    },
+    "availableSlots": {
+      "2026-05-18": ["10:00", "12:00"],
+      "2026-05-22": ["08:00", "11:00", "14:00"],
+      "2026-05-25": ["09:00", "11:30"]
+    },
+    "auspiciousDates": ["2026-05-18", "2026-05-22", "2026-05-25"]
+  }
+]
