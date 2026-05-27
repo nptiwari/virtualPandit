@@ -227,3 +227,8 @@ The app uses the **Dharma Digital** design system, inspired by the spiritual nat
 - **No network API calls** — all pandit and mantra data loads from `assets/data/*.json` via Flutter's `rootBundle`. Pandit photos use `pravatar.cc` URLs (internet connection required for photos only).
 - **Bookings are in-memory** — created bookings persist for the session but reset on app restart. A real backend integration would replace `MockDataService`.
 - **Audio playback is simulated** — the mantra player uses a `Timer` to advance the progress bar. Actual audio files are not bundled; integrating `just_audio` would enable real playback.
+
+## Troubleshooting
+
+**Time slots not showing in the booking calendar?**
+The app prevents booking in the past. If the mock data in `assets/data/pandits.json` contains dates that are now in the past, time slots will not appear. To fix this, update the dates inside `availableSlots` and `auspiciousDates` in the JSON file to current or future dates.
